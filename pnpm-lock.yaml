@@ -13,16 +13,16 @@ importers:
     dependencies:
       '@infernus/colandreas':
         specifier: ^0.4.0
-        version: 0.4.0(@infernus/core@0.16.1)
+        version: 0.4.0(@infernus/core@0.16.2)
       '@infernus/core':
-        specifier: ^0.16.1
-        version: 0.16.1
+        specifier: ^0.16.2
+        version: 0.16.2
       '@infernus/e-selection':
         specifier: ^0.2.0
-        version: 0.2.0(@infernus/core@0.16.1)
+        version: 0.2.0(@infernus/core@0.16.2)
       '@infernus/raknet':
         specifier: ^0.16.0
-        version: 0.16.0(@infernus/core@0.16.1)
+        version: 0.16.0(@infernus/core@0.16.2)
       '@prisma/adapter-pg':
         specifier: ^7.10.1
         version: 7.10.1
@@ -244,8 +244,8 @@ packages:
     peerDependencies:
       '@infernus/core': ^0.16.0
 
-  '@infernus/core@0.16.1':
-    resolution: {integrity: sha512-Z6iUk62ZwV3lmr4aeyhDjWxskY+2PpGenpQVJU8I+0K2OqzG/LvW6krUE7/HrDl3SbiqoQstP5i6St2MB6bBHQ==}
+  '@infernus/core@0.16.2':
+    resolution: {integrity: sha512-2bwZIOBqBIfho0Ob3pyVB+ckYKKPhQ+tkkZSwOtl2KtX2QC76anaDO/77F8W96NJ+850+eusoc49p9MzkW2JwA==}
 
   '@infernus/e-selection@0.2.0':
     resolution: {integrity: sha512-QghCwxolOPLARe5VO+onjjL3xuoPV65kMImoxgI+hkB7M5U1QLOtxei6kAxoTbf98VfYnbXty9TQ+I8/uHy0VQ==}
@@ -2380,21 +2380,21 @@ snapshots:
     dependencies:
       '@hapi/hoek': 11.0.8
 
-  '@infernus/colandreas@0.4.0(@infernus/core@0.16.1)':
+  '@infernus/colandreas@0.4.0(@infernus/core@0.16.2)':
     dependencies:
-      '@infernus/core': 0.16.1
+      '@infernus/core': 0.16.2
 
-  '@infernus/core@0.16.1':
+  '@infernus/core@0.16.2':
     dependencies:
       iconv-lite: 0.7.3
 
-  '@infernus/e-selection@0.2.0(@infernus/core@0.16.1)':
+  '@infernus/e-selection@0.2.0(@infernus/core@0.16.2)':
     dependencies:
-      '@infernus/core': 0.16.1
+      '@infernus/core': 0.16.2
 
-  '@infernus/raknet@0.16.0(@infernus/core@0.16.1)':
+  '@infernus/raknet@0.16.0(@infernus/core@0.16.2)':
     dependencies:
-      '@infernus/core': 0.16.1
+      '@infernus/core': 0.16.2
 
   '@infernus/types@0.1.1': {}
 
