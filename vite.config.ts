@@ -25,11 +25,10 @@ export default defineConfig(({ mode }) => {
     build: {
       target: "node22",
       ssr: true,
-      lib: {
-        formats: ["es"],
-        entry: "src/main.ts",
-      },
+      outDir: "dist",
+      emptyOutDir: !isDev,
       sourcemap: isDev,
+      minify: !isDev,
       watch: isDev
         ? {
             clearScreen: true,
@@ -37,16 +36,13 @@ export default defineConfig(({ mode }) => {
           }
         : null,
       rolldownOptions: {
-        output: {
-          minify: !isDev,
-          cleanDir: !isDev,
-          dir: "dist",
-          entryFileNames: "bundle.js",
+        input: {
+          bundle: path.resolve(import.meta.dirname, "src/main.ts"),
         },
       },
     },
     resolve: {
-      alias: [{ find: "@", replacement: path.resolve(import.meta.dirname, "src") }],
+      tsconfigPaths: true,
     },
   };
 });

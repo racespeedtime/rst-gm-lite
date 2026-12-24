@@ -131,7 +131,7 @@ export function createSpeed3d(player: Player, vehicle: Vehicle): DynamicObject |
 /** 刷新 3d 速度表贴图文字（原版格式：三位补零 + KMH） */
 export function updateSpeed3d(player: Player, obj: DynamicObject, speed: number): void {
   obj.setMaterialText(
-    player.charset,
+    player.outputCharset,
     0,
     `${String(Math.floor(speed)).padStart(3, "0")} KMH`,
     ObjectMaterialTextSizeEnum._512x256,

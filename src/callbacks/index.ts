@@ -86,8 +86,9 @@ async function handlePlayerConnect(player: Player) {
   // 认证流程期间锁定，万能面板等入口不可打断
   lockPlayer(player.id);
   try {
-    // 1. 默认字符集 gbk（须在所有文本交互前设置）
-    player.charset = DEFAULT_CHARSET;
+    // 1. 默认字符集 gbk（须在所有文本交互前设置；core 0.16 起输入/输出编码分开）
+    player.inputCharset = DEFAULT_CHARSET;
+    player.outputCharset = DEFAULT_CHARSET;
 
     // 2. 先进观战模式（隐藏玩家）：否则连接后客户端默认已出生在世界 0，
     //    认证/大厅选择期间人就已经出现在世界（虚空/默认点）。观战模式下

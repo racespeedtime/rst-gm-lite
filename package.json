@@ -20,10 +20,10 @@
   "type": "module",
   "scripts": {
     "serve": "cross-env NODE_ENV=production pnpm exec ./omp-server",
-    "dev": "cross-env NODE_ENV=development run-p -r dev:server dev:watch",
+    "dev": "rimraf dist && cross-env NODE_ENV=development run-p -r dev:server dev:watch",
     "dev:watch": "vite build -m development",
-    "dev:server": "nodemon -x \"pnpm exec ./omp-server\" -I",
-    "build": "cross-env NODE_ENV=production vite build",
+    "dev:server": "wait-on dist/bundle.js && nodemon -x \"pnpm exec ./omp-server\" -I",
+    "build": "cross-env NODE_ENV=production tsrs --noEmit && vite build",
     "format": "oxfmt",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
@@ -34,41 +34,43 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@infernus/colandreas": "^0.3.0",
-    "@infernus/core": "^0.15.0",
-    "@infernus/e-selection": "^0.1.0",
-    "@infernus/raknet": "^0.15.0",
+    "@infernus/colandreas": "^0.4.0",
+    "@infernus/core": "^0.16.1",
+    "@infernus/e-selection": "^0.2.0",
+    "@infernus/raknet": "^0.16.0",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "bcryptjs": "^3.0.3",
-    "dotenv": "^18.0.8",
+    "dotenv": "^18.0.10",
     "winston": "^3.19.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@infernus/types": "^0.1.1",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "cross-env": "^10.1.0",
-    "globals": "^17.13.0",
+    "globals": "^17.15.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "node-gyp": "^13.1.0",
+    "lint-staged": "^17.7.1",
+    "node-gyp": "^13.2.0",
     "nodemon": "^3.1.14",
-    "npm-run-all2": "^9.0.3",
-    "oxfmt": "^0.73.0",
-    "oxlint": "^1.88.0",
-    "oxlint-tsgolint": "^7.0.2004",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "prisma": "^7.10.1",
-    "typescript": "^6.0.3",
-    "vite": "^8.3.4"
+    "rimraf": "^6.1.6",
+    "tsrs": "^7.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "wait-on": "^9.5.1"
   },
   "lint-staged": {
     "*.{ts,js}": "pnpm run lint",
     "*.{ts,js,json,yml}": "pnpm run format"
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   }
 }
