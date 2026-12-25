@@ -77,7 +77,7 @@ export function initInvincible(): void {
 
   // 玩家对他人造成伤害：目标无敌时本可在此拦截（open.mp 返回值不阻止伤害，仅作提示保留）
   PlayerEvent.onGiveDamage(({ player: attacker, damage: victim, next }) => {
-    if (invincibleSet.has(victim.id)) {
+    if (victim && invincibleSet.has(victim.id)) {
       // 提示攻击者目标无敌（视觉反馈，实际拦截由 raknet 层完成）。
       // 节流：自动武器扫射会每帧触发 → 同一攻击者-目标 3 秒内只提示一次
       const key = `${attacker.id}:${victim.id}`;

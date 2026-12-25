@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@infernus/colandreas": "^0.4.0",
-    "@infernus/core": "^0.16.2",
+    "@infernus/core": "^0.16.3",
     "@infernus/e-selection": "^0.2.0",
     "@infernus/raknet": "^0.16.0",
     "@prisma/adapter-pg": "^7.10.1",
