@@ -12,17 +12,17 @@ importers:
   .:
     dependencies:
       '@infernus/colandreas':
-        specifier: ^0.4.0
-        version: 0.4.0(@infernus/core@0.16.3)
+        specifier: ^0.4.1
+        version: 0.4.1(@infernus/core@0.16.4)
       '@infernus/core':
-        specifier: ^0.16.3
-        version: 0.16.3
+        specifier: ^0.16.4
+        version: 0.16.4
       '@infernus/e-selection':
-        specifier: ^0.2.0
-        version: 0.2.0(@infernus/core@0.16.3)
+        specifier: ^0.2.1
+        version: 0.2.1(@infernus/core@0.16.4)
       '@infernus/raknet':
         specifier: ^0.16.0
-        version: 0.16.0(@infernus/core@0.16.3)
+        version: 0.16.0(@infernus/core@0.16.4)
       '@prisma/adapter-pg':
         specifier: ^7.10.1
         version: 7.10.1
@@ -239,18 +239,18 @@ packages:
   '@hapi/topo@6.0.2':
     resolution: {integrity: sha512-KR3rD5inZbGMrHmgPxsJ9dbi6zEK+C3ZwUwTa+eMwWLz7oijWUTWD2pMSNNYJAU6Qq+65NkxXjqHr/7LM2Xkqg==}
 
-  '@infernus/colandreas@0.4.0':
-    resolution: {integrity: sha512-waaATqx9O1bQDVbVO9vDIkZ3sw6ttQLjtqRuiqFK7XARpIZex+7VBRhug6lxlI8kBx+gT964PXDQ6805FARizQ==}
+  '@infernus/colandreas@0.4.1':
+    resolution: {integrity: sha512-QrKUQXcSDxWhpizUS9t76aceT+tVdMuoEuOY050DOHUIyJ0F622CQ+VJp5ViMqdqmGIipt2xcYLkFIdjNkOlwg==}
     peerDependencies:
-      '@infernus/core': ^0.16.0
+      '@infernus/core': ^0.16.3
 
-  '@infernus/core@0.16.3':
-    resolution: {integrity: sha512-9kX/Vrhf72bZMrqbI4/3s2KfHbdW9/2ulTv7lahjVBAtfkuBRR7Ks0NTZuD8HswcDBrme7A6dhrdgIN9I7i2Jg==}
+  '@infernus/core@0.16.4':
+    resolution: {integrity: sha512-6OBWlg/iO9geOzQ3VhInpZbzzmJqVrALBZ5eSj72MLwOCYukXvjVBWsluNcINl+SPQIfKrXx76FraBW1gUPZ6A==}
 
-  '@infernus/e-selection@0.2.0':
-    resolution: {integrity: sha512-QghCwxolOPLARe5VO+onjjL3xuoPV65kMImoxgI+hkB7M5U1QLOtxei6kAxoTbf98VfYnbXty9TQ+I8/uHy0VQ==}
+  '@infernus/e-selection@0.2.1':
+    resolution: {integrity: sha512-ybHo6DDkZNeG1Q7ZNGH5q5Uy6GMiEutW9iL6gmqiPy4lAZ7R9U89qVSnV1ni8Wits60Lwf/rqznr8eJzbzM3Yg==}
     peerDependencies:
-      '@infernus/core': ^0.16.0
+      '@infernus/core': ^0.16.3
 
   '@infernus/raknet@0.16.0':
     resolution: {integrity: sha512-mE8T5ZNX71BURX+bayXHcNjV3EezhUt3Hph3SX3xlV3FOCu8YZDiM99mPOrZqAffMFVa+qzrdZVej1Mu15+OQg==}
@@ -2380,21 +2380,21 @@ snapshots:
     dependencies:
       '@hapi/hoek': 11.0.8
 
-  '@infernus/colandreas@0.4.0(@infernus/core@0.16.3)':
+  '@infernus/colandreas@0.4.1(@infernus/core@0.16.4)':
     dependencies:
-      '@infernus/core': 0.16.3
+      '@infernus/core': 0.16.4
 
-  '@infernus/core@0.16.3':
+  '@infernus/core@0.16.4':
     dependencies:
       iconv-lite: 0.7.3
 
-  '@infernus/e-selection@0.2.0(@infernus/core@0.16.3)':
+  '@infernus/e-selection@0.2.1(@infernus/core@0.16.4)':
     dependencies:
-      '@infernus/core': 0.16.3
+      '@infernus/core': 0.16.4
 
-  '@infernus/raknet@0.16.0(@infernus/core@0.16.3)':
+  '@infernus/raknet@0.16.0(@infernus/core@0.16.4)':
     dependencies:
-      '@infernus/core': 0.16.3
+      '@infernus/core': 0.16.4
 
   '@infernus/types@0.1.1': {}
 

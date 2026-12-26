@@ -34,9 +34,9 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@infernus/colandreas": "^0.4.0",
-    "@infernus/core": "^0.16.3",
-    "@infernus/e-selection": "^0.2.0",
+    "@infernus/colandreas": "^0.4.1",
+    "@infernus/core": "^0.16.4",
+    "@infernus/e-selection": "^0.2.1",
     "@infernus/raknet": "^0.16.0",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
